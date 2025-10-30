@@ -1,0 +1,33 @@
+
+-- Registered user Table
+
+CREATE TABLE [dbo].[RegisterTest](
+	NIC varchar(50) primary key not null,
+	Username varchar(50) not null,
+	Password varchar(50) not null
+) 
+
+select * from [RegisterTest]
+insert into RegisterTest(NIC,Username,Password) values ('200012344562','Admin','123')
+
+
+-- CriminalData Table
+
+CREATE TABLE [dbo].[CriminalData](
+	ArrestNo int primary key not null,
+    Name varchar(max) null,
+    AliasName varchar(max) null,
+    DOB datetime null,
+    Gender varchar(50) null,
+    Nationality varchar(50) null,
+    Religion varchar(50) null,
+    Hometown varchar(max) null,
+    ArrestDate datetime null,
+    ArrestReason varchar(max) null,
+    ArrestPlace varchar(max) null,
+    ImageName varchar(50) null
+) 
+
+
+select * from [CriminalData]
+TRUNCATE TABLE [CriminalData]
